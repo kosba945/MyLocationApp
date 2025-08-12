@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">MyLocationApp</string>
+    <string name="google_maps_key">AIzaSyDE5yuZ-3SAhR0fMJxQ8_DSQVRDuX92sJU</string>
+</resources>
